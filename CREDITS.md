@@ -1,0 +1,10 @@
+# Screenshot photo credits
+
+These photographs were resized, converted to WebP and cropped for display. They remain under CC BY-SA 4.0.
+
+- [Piña fibre Balete Aklan Raquel Eliserio violetH.jpg](https://commons.wikimedia.org/wiki/File:Pi%C3%B1a_fibre_Balete_Aklan_Raquel_Eliserio_violetH.jpg) by Valenzuela400 • [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) • [Original](https://upload.wikimedia.org/wikipedia/commons/1/18/Pi%C3%B1a_fibre_Balete_Aklan_Raquel_Eliserio_violetH.jpg)
+- [Piña Barong tagalog AklanA.jpg](https://commons.wikimedia.org/wiki/File:Pi%C3%B1a_Barong_tagalog_AklanA.jpg) by Valenzuela400 • [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) • [Original](https://upload.wikimedia.org/wikipedia/commons/8/81/Pi%C3%B1a_Barong_tagalog_AklanA.jpg)
+- [Piña Hand fan Aklan woodenE.jpg](https://commons.wikimedia.org/wiki/File:Pi%C3%B1a_Hand_fan_Aklan_woodenE.jpg) by Valenzuela400 • [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) • [Original](https://upload.wikimedia.org/wikipedia/commons/d/dd/Pi%C3%B1a_Hand_fan_Aklan_woodenE.jpg)
+- [Banga Aklan State University Piña Resource center natural fibre5.jpg](https://commons.wikimedia.org/wiki/File:Banga_Aklan_State_University_Pi%C3%B1a_Resource_center_natural_fibre5.jpg) by Valenzuela400 • [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) • [Original](https://upload.wikimedia.org/wikipedia/commons/b/ba/Banga_Aklan_State_University_Pi%C3%B1a_Resource_center_natural_fibre5.jpg)
+- [Pinya Weaving.jpg](https://commons.wikimedia.org/wiki/File:Pinya_Weaving.jpg) by Mhlayson • [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) • [Original](https://upload.wikimedia.org/wikipedia/commons/c/ca/Pinya_Weaving.jpg)
+- [Pineapple Fiber Weaving in Aklan.jpg](https://commons.wikimedia.org/wiki/File:Pineapple_Fiber_Weaving_in_Aklan.jpg) by Mhlayson • [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) • [Original](https://upload.wikimedia.org/wikipedia/commons/7/7c/Pineapple_Fiber_Weaving_in_Aklan.jpg)
