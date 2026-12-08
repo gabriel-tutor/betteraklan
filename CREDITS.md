@@ -1,0 +1,1 @@
+Portrait in desktop and mobile screenshots — [Lezo Pottery by Ree Dexter](https://www.flickr.com/photos/rdexter/4982658103/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), converted to WebP and cropped for the page.
